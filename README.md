@@ -1,4 +1,4 @@
-# 实验平台框架
+# PhyCQP Platform Framework for Continual Soft Sensing
 
 [English](README_EN.md)
 
